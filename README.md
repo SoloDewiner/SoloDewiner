@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,100:1E2A44&height=200&section=header&text=SoloDewiner&fontSize=60&fontColor=CBFF00&animation=fadeIn&fontAlignY=38&desc=Software%20%7C%20Security%20%7C%20Automation&descAlignY=58&descSize=18" alt="SoloDewiner banner" />
+<img src="assets/banner.svg" alt="SoloDewiner — Software, Security, Automation" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=CBFF00&center=true&vCenter=true&width=600&lines=Software+Engineer;Security+Researcher;Automation+Builder;Founder+of+Dewiner" alt="Typing SVG" />
 
@@ -39,8 +39,10 @@ I am a software engineer and security researcher, and the founder of **[Dewiner]
 
 <div align="center">
 
+<!-- Stats card commented out for now (plan 202) — few repos yet; restore when the numbers are worth showing.
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=SoloDewiner&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=CBFF00&icon_color=FFB547&text_color=C9D1D9&count_private=false" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SoloDewiner&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=CBFF00&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+-->
+<img src="assets/languages.svg" alt="Most used languages" width="700" />
 
 <img src="https://streak-stats.demolab.com?user=SoloDewiner&theme=dark&hide_border=true&background=0D1117&ring=CBFF00&fire=FFB547&currStreakLabel=CBFF00" alt="GitHub streak" />
 
@@ -103,6 +105,6 @@ I am a software engineer and security researcher, and the founder of **[Dewiner]
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E2A44,100:070B14&height=120&section=footer&animation=fadeIn" alt="footer" />
+<img src="assets/footer.svg" alt="Dewiner — dewiner.ir" width="100%" />
 
 </div>
